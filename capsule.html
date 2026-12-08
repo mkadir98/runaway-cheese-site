@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runaway Cheese: Capsule machine odds</title>
+<link rel="stylesheet" href="style.css">
+<style>
+table { border-collapse: collapse; width: 100%; margin: 0.6em 0 1em; }
+th, td { border-bottom: 1px solid #ddd; padding: 0.35em 0.4em; text-align: left; }
+td.n { text-align: right; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+<h1>Runaway Cheese</h1>
+<p><a href="index.html">Support</a> · <a href="#ja">日本語</a> · <a href="#ko">한국어</a> · <a href="#zh-hant">繁體中文</a> · <a href="#zh-hans">简体中文</a> · <a href="#tr">Türkçe</a></p>
+
+<h2>Capsule machine: what is in it, and the odds</h2>
+<p>The capsule machine (in the shop) gives one cosmetic item per pull: a cheese, a trail or an outfit for the
+runners. Items only change how things look; none makes the game easier.</p>
+<ul>
+<li>A pull costs <b>250 cheese</b> (cheese is earned by playing, and can also be bought). Your very first pull is free.</li>
+<li><b>No repeats:</b> an item you already own never comes out again. A series of 12 items is complete after 12 pulls, so
+the whole series costs at most 12 pulls.</li>
+<li>Each pull draws from the items you do not own yet: every ordinary item left is equally likely, and the secret item is
+half as likely as one ordinary item. The game shows the exact chances before every pull (tap ODDS).</li>
+<li>Completing a series gives no extra reward.</li>
+<li>The machine is not offered in Belgium; there the same items are sold for a fixed price.</li>
+</ul>
+<p>Series 1, "Japanese Sweets". Chances of the first pull (with all 12 items still in the machine):</p>
+<table>
+<tr><th>Item</th><th>Kind</th><th class="n">Chance</th></tr>
+<tr><td>Matcha</td><td>Cheese</td><td class="n">8.70%</td></tr>
+<tr><td>Yuzu</td><td>Cheese</td><td class="n">8.70%</td></tr>
+<tr><td>Black Sesame</td><td>Cheese</td><td class="n">8.70%</td></tr>
+<tr><td>Sakura</td><td>Cheese</td><td class="n">8.70%</td></tr>
+<tr><td>Kohaku (red and white)</td><td>Cheese</td><td class="n">8.70%</td></tr>
+<tr><td>Kohaku</td><td>Trail</td><td class="n">8.70%</td></tr>
+<tr><td>Matcha Dust</td><td>Trail</td><td class="n">8.70%</td></tr>
+<tr><td>Gold Dust</td><td>Trail</td><td class="n">8.70%</td></tr>
+<tr><td>Festival (happi coats)</td><td>Outfit</td><td class="n">8.70%</td></tr>
+<tr><td>Sports Day</td><td>Outfit</td><td class="n">8.70%</td></tr>
+<tr><td>Tracksuits</td><td>Outfit</td><td class="n">8.70%</td></tr>
+<tr><td>Secret: Gold Leaf</td><td>Cheese</td><td class="n">4.35%</td></tr>
+</table>
+<p>After each pull the item drawn leaves the machine and the chances of the rest rise: with n ordinary items and the
+secret item left, each ordinary item has 1 / (n + 0.5) and the secret item 0.5 / (n + 0.5).</p>
+
+<hr>
+<h2 id="ja">チーズガチャ：提供割合（日本語）</h2>
+<ul>
+<li>1回 <b>250チーズ</b>（チーズはプレイで手に入り、購入もできます）。いちばん最初の1回は無料です。</li>
+<li><b>ダブりなし：</b>持っているアイテムは二度と出ません。12種類のシリーズは12回ですべてそろいます。</li>
+<li>まだ持っていないアイテムから抽選します。残りの通常アイテムはどれも同じ確率で、シークレットはその半分の確率です。毎回、回す前にゲーム内（提供割合）で正確な確率を表示します。</li>
+<li>シリーズをコンプリートしても追加の報酬はありません。アイテムは見た目だけで、ゲームが有利になることはありません。</li>
+</ul>
+<p>シリーズ1「和スイーツ」、1回目の確率：抹茶・柚子・黒ごま・桜・紅白（チーズ）、紅白・抹茶パウダー・金粉（トレイル）、法被・運動会・ジャージ（衣装）は各 <b>8.70%</b>、シークレット：金箔（チーズ）は <b>4.35%</b>。</p>
+
+<hr>
+<h2 id="ko">확률형 아이템 정보: 캡슐 뽑기 (한국어)</h2>
+<ul>
+<li>1회 <b>250 치즈</b> (치즈는 플레이로 얻고 구매도 가능). 맨 처음 1회는 무료입니다.</li>
+<li><b>중복 없음:</b> 이미 가진 아이템은 다시 나오지 않습니다. 12종 시리즈는 12회면 모두 모입니다.</li>
+<li>아직 없는 아이템 중에서 뽑습니다. 남은 일반 아이템은 모두 같은 확률이고, 시크릿 아이템은 그 절반입니다. 매번 뽑기 전에 게임 안(확률)에서 정확한 확률을 보여 줍니다.</li>
+<li>시리즈를 완성해도 추가 보상은 없습니다. 아이템은 외형만 바꾸며 게임을 유리하게 하지 않습니다.</li>
+</ul>
+<p>시리즈 1 "일본 디저트", 첫 뽑기 확률: 말차·유자·흑임자·사쿠라·홍백(치즈), 홍백·말차 가루·금가루(트레일), 축제·운동회·체육복(의상) 각 <b>8.70%</b>, 시크릿: 금박(치즈) <b>4.35%</b>.</p>
+
+<hr>
+<h2 id="zh-hant">扭蛋機率公示（繁體中文）</h2>
+<ul>
+<li>每次 <b>250 起司</b>（起司可透過遊玩取得，也可購買）。第一次免費。</li>
+<li><b>不會重複：</b>已擁有的物品不會再出現。12 種系列轉 12 次即可全部集齊。</li>
+<li>從尚未擁有的物品中抽出：剩下的一般物品機率相同，隱藏版為其一半。每次轉之前，遊戲內（機率）都會顯示確切機率。</li>
+<li>集齊系列沒有額外獎勵。物品只改變外觀，不會讓遊戲變得更有利。</li>
+</ul>
+<p>系列 1「日式甜點」，第一次的機率：抹茶、柚子、黑芝麻、櫻花、紅白（起司），紅白、抹茶粉、金粉（拖尾），祭典、運動會、運動服（服裝）各 <b>8.70%</b>；隱藏版：金箔（起司）<b>4.35%</b>。</p>
+
+<hr>
+<h2 id="zh-hans">扭蛋概率公示（简体中文）</h2>
+<p>每次 <b>250 奶酪</b>，第一次免费；不会重复，12 次集齐全部 12 件。从尚未拥有的物品中抽取：剩下的普通物品概率相同，隐藏款为其一半；每次扭之前游戏内会显示确切概率。集齐系列没有额外奖励。第一次的概率：11 件普通物品各 <b>8.70%</b>，隐藏款金箔（奶酪）<b>4.35%</b>。</p>
+
+<hr>
+<h2 id="tr">Kapsül makinesi: olasılıklar (Türkçe)</h2>
+<p>Çevirme başına <b>250 peynir</b>, en ilk çevirme bedava. Aynı eşya iki kez çıkmaz: 12 eşyalık seri 12 çevirmede tamamlanır.
+Sahip olmadığın eşyalardan çekilir: kalan her normal eşyanın şansı eşit, gizli eşyanınki onun yarısı; her çevirmeden önce
+oyun içinde (OLASILIKLAR) tam oranlar gösterilir. Seriyi tamamlamanın ek ödülü yoktur. İlk çevirmede 11 normal eşyanın
+her biri <b>%8,70</b>, gizli Altın Varak peyniri <b>%4,35</b>.</p>
+</main>
+</body>
+</html>
